@@ -145,10 +145,21 @@ http://127.0.0.1:5000
 
 ---
 
-## Author
+---
 
-Naga Prem Sai Nellure
+## Developer
 
-Graduate Student — Florida Atlantic University
+**Naga Prem Sai Nellure**  
+Graduate Student - Florida Atlantic University  
 
-AI • Cybersecurity • IoT • Software Engineering
+Specializations:
+- Artificial Intelligence
+- Cybersecurity
+- IoT Systems
+- Software Engineering
+
+GitHub: https://github.com/Premsai8991  
+LinkedIn: https://linkedin.com/in/nellure-naga-prem-sai  
+Portfolio: https://premsai8991.github.io/portfolio/
+
+---
