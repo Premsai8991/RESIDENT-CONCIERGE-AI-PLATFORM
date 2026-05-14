@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | Resident Concierge AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<section class="login-portal">
+    <div class="login-card">
+
+        <div class="login-header">
+            <h1>Resident Concierge AI</h1>
+            <p>Housing, resident services, tourism support, and AI-assisted operations in one platform.</p>
+        </div>
+
+        <div class="portal-grid">
+            <div class="portal-option">
+                <h3>Resident Portal</h3>
+                <p>Submit service requests, book local services, and use the AI concierge assistant.</p>
+                <span>Demo: resident / resident123</span>
+            </div>
+
+            <div class="portal-option">
+                <h3>Admin Operations</h3>
+                <p>Review resident requests, monitor bookings, and manage service workflows.</p>
+                <span>Demo: admin / admin123</span>
+            </div>
+        </div>
+
+        {% if error %}
+            <p class="error-message">{{ error }}</p>
+        {% endif %}
+
+        <form method="POST" class="login-form">
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Enter username" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit">Enter Platform</button>
+        </form>
+
+    </div>
+</section>
+
+</body>
+</html>

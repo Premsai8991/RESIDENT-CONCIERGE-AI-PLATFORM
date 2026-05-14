@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Local Services</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Resident Concierge AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/request-service">Request Service</a>
+        <a href="/ai-assistant">AI Assistant</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<section class="page-header">
+    <h1>Housing & Tourism Services</h1>
+    <p>Book local support services connected to resident and tourism operations.</p>
+</section>
+
+<section class="services-grid">
+
+    {% for service in services %}
+
+    <div class="service-card">
+        <h3>{{ service.name }}</h3>
+        <p>{{ service.type }}</p>
+
+        <form method="POST">
+
+            <input type="hidden" name="service_name" value="{{ service.name }}">
+            <input type="hidden" name="service_type" value="{{ service.type }}">
+
+            <label>Resident Name</label>
+            <input type="text" name="resident_name" required>
+
+            <label>Preferred Date</label>
+            <input type="date" name="preferred_date" required>
+
+            <button type="submit">Book Service</button>
+
+        </form>
+    </div>
+
+    {% endfor %}
+
+</section>
+
+</body>
+</html>

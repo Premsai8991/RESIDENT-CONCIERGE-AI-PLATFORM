@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Resident Concierge AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/request-service">Request Service</a>
+        <a href="/local-services">Local Services</a>
+        <a href="/ai-assistant">AI Assistant</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<section class="admin-section">
+
+    <h1>Admin Operations Panel</h1>
+
+    <div class="table-container">
+
+        <h2>Resident Service Requests</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Resident</th>
+                <th>Apartment</th>
+                <th>Category</th>
+                <th>Priority</th>
+                <th>Status</th>
+                <th>Created</th>
+                <th>Actions</th>
+            </tr>
+
+            {% for row in requests_data %}
+            <tr>
+                <td>{{ row[0] }}</td>
+                <td>{{ row[1] }}</td>
+                <td>{{ row[2] }}</td>
+                <td>{{ row[3] }}</td>
+                <td>{{ row[5] }}</td>
+                <td>{{ row[6] }}</td>
+                <td>{{ row[7] }}</td>
+                <td>
+                    <a href="/resolve_request/{{ row[0] }}" class="action-btn">Resolve</a>
+                    <a href="/delete_request/{{ row[0] }}" class="delete-btn">Delete</a>
+                </td>
+            </tr>
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+    <div class="table-container">
+
+        <h2>Local Service Bookings</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Resident</th>
+                <th>Service</th>
+                <th>Type</th>
+                <th>Preferred Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+
+            {% for row in bookings_data %}
+            <tr>
+                <td>{{ row[0] }}</td>
+                <td>{{ row[1] }}</td>
+                <td>{{ row[2] }}</td>
+                <td>{{ row[3] }}</td>
+                <td>{{ row[4] }}</td>
+                <td>{{ row[5] }}</td>
+                <td>
+                    <a href="/complete_booking/{{ row[0] }}" class="action-btn">Complete</a>
+                    <a href="/delete_booking/{{ row[0] }}" class="delete-btn">Delete</a>
+                </td>
+            </tr>
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+</section>
+
+</body>
+</html>

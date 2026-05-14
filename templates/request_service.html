@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Request Service</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Resident Concierge AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/local-services">Local Services</a>
+        <a href="/ai-assistant">AI Assistant</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<section class="form-section">
+    <div class="form-container">
+
+        <h1>Resident Service Request</h1>
+
+        <form method="POST">
+
+            <label>Resident Name</label>
+            <input type="text" name="resident_name" required>
+
+            <label>Apartment / Unit</label>
+            <input type="text" name="apartment" required>
+
+            <label>Category</label>
+            <select name="category" required>
+                <option value="Maintenance">Maintenance</option>
+                <option value="Cleaning">Cleaning</option>
+                <option value="Move-In Support">Move-In Support</option>
+                <option value="Internet / Technical">Internet / Technical</option>
+                <option value="Travel Assistance">Travel Assistance</option>
+            </select>
+
+            <label>Description</label>
+            <textarea name="description" rows="5" required></textarea>
+
+            <label>Priority</label>
+            <select name="priority" required>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Resident Concierge AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Resident Concierge AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/request-service">Request Service</a>
+        <a href="/local-services">Local Services</a>
+        <a href="/ai-assistant">AI Assistant</a>
+        <a href="/admin">Admin</a>
+        <a href="/logout">Logout</a>
+    </div>
+</nav>
+
+<section class="page-header">
+    <h1>Resident Operations Dashboard</h1>
+    <p>Overview of service activity, resident support, and concierge requests.</p>
+</section>
+
+<section class="stats-grid">
+    <div class="stat-card">
+        <h2>{{ total_requests }}</h2>
+        <p>Total Service Requests</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>{{ open_requests }}</h2>
+        <p>Open Requests</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>{{ total_bookings }}</h2>
+        <p>Local Service Bookings</p>
+    </div>
+</section>
+
+<section class="quick-actions">
+    <h2>Quick Actions</h2>
+    <div class="action-grid">
+        <a href="/request-service" class="action-card">Submit Service Request</a>
+        <a href="/local-services" class="action-card">Book Local Service</a>
+        <a href="/ai-assistant" class="action-card">Ask AI Concierge</a>
+        <a href="/admin" class="action-card">View Admin Panel</a>
+    </div>
+</section>
+
+</body>
+</html>
