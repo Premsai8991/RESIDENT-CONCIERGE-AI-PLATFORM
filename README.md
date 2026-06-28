@@ -80,6 +80,8 @@ Username: resident
 Password: resident123
 ```
 
+---
+
 ### Admin Access
 
 ```text
