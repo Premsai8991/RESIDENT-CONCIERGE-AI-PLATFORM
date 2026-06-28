@@ -70,6 +70,8 @@ resident-concierge-ai-platform/
 ├── app.py
 ├── requirements.txt
 └── README.md
+```
+
 
 ## Demo Accounts
 
