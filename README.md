@@ -73,8 +73,6 @@ resident-concierge-ai-platform/
 
 ## Demo Accounts
 
----
-
 ### Resident Access
 
 ```text
@@ -82,16 +80,12 @@ Username: resident
 Password: resident123
 ```
 
----
-
 ### Admin Access
 
 ```text
 Username: admin
 Password: admin123
 ```
-
----
 
 ## Screenshots
 
